@@ -100,10 +100,10 @@ Project/
    - Uses the `toggleDescription(descId)` function to control visibility: checks if the drink description attribute is hidden, toggles it on click, and dynamically updates the button text between `View Description` and `Hide Description`.
 
 2. **Dynamic footer (current date and time)**
-   - Uses the 'updateDateTime()' function to show the current date and time in the footer and refreshes every second with 'setInterval'
+   - Uses the `updateDateTime()` function to show the current date and time in the footer and refreshes every second with 'setInterval'
   
 3. **Contact form validation**
-   - Uses the 'setupContactForm()' to check that Name, Email and Message are filled in and validates the email format with a regular expression. A red or green confirmation message is shown, and the form is cleared on success.
+   - Uses the `setupContactForm()` to check that Name, Email and Message are filled in and validates the email format with a regular expression. A red or green confirmation message is shown, and the form is cleared on success.
 
 # **Additional features**
 4. **Best Seller View Details**:
