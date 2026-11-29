@@ -124,11 +124,11 @@ Project/
 | :--- | :--- |
 | **Yu Shen and Mariana** | • Planned website structure, user flow, and section organization.<br>• Built and refined semantic HTML5 markup (`<header>`, `<nav>`, `<main>`, `<section>`, `<article>`, `<aside>`, `<figure>`, `<address>`, `<footer>`) and accessibility attributes.<br>• Designed the complete CSS stylesheet (`styles.css`), including color palette variables, typography, Flexbox/Grid layouts, hover animations, and mobile responsiveness. |
 | **Iida** | • Implemented JavaScript functionality and interactivity, including the menu show/hide description (`toggleDescription`) and Best Seller "View Details" navigation (`selectProduct`).<br>• Made the search feature (`#searchInput`) with card filtering and result count feedback.<br>• Created the food item rating system with interactive star buttons (`rateProduct`, `updateRatingDisplay`), running avg calculation, and review count updates. <br>• Made necessary changes or additions to HTML and CSS for the new JavaScript features.|
-｜**Zhi Min**｜• **Add to cart:** the customer chooses a quantity in the product popup and adds the drink to the cart, and the cart counter in the navigation bar updates automatically.
+| **Zhi Min** |• **Add to cart:** the customer chooses a quantity in the product popup and adds the drink to the cart, and the cart counter in the navigation bar updates automatically.
 • **Cart sidebar:** the cart shows each item with its image, unit price and item total. Customers can change quantities or remove items, and the subtotal, delivery fee and total update automatically.
-• **Checkout simulation:** the delivery information form leads to an order confirmation page with an order ID and a receipt summarising the order.|
-|**Cheau Si**| • **Dynamic footer:** the footer displays the current date and time and updates automatically every second using `Date` and `setInterval()`.
-• **Contact form validation:** when the form is submitted, the script checks that the name, email and message fields are all filled and that the email address has a valid format. Invalid fields are highlighted in red and an error message is shown. If everything is valid, a success message is displayed and the form is cleared.|
+• **Checkout simulation:** the delivery information form leads to an order confirmation page with an order ID and a receipt summarising the order. |
+| **Cheau Si** | • **Dynamic footer:** the footer displays the current date and time and updates automatically every second using `Date` and `setInterval()`.
+• **Contact form validation:** when the form is submitted, the script checks that the name, email and message fields are all filled and that the email address has a valid format. Invalid fields are highlighted in red and an error message is shown. If everything is valid, a success message is displayed and the form is cleared. |
 
 ---
 
