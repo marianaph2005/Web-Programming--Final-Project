@@ -126,8 +126,8 @@ textarea:focus-visible {
 }
 
 .logo img {
-    height: 56px;
-    width: auto;
+    height: 150px;
+    width: 200px;
     object-fit: contain;
     transition: transform var(--transition);
 }
