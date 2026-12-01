@@ -81,7 +81,7 @@ KOCHA Single-Page Web Application (index.html)
 │   │       ├── [View / Hide Description] ──▶ Toggles inline drink description
 │   │       └── [Order Now] ──▶ Opens #productModal
 │   │
-│   ├── 5. Product Detail Popup (#productModal)
+│   ├── 5. Product Detail Template (#product), displayed inside the Product Detail Modal (#productModal)
 │   │   ├── Drink Image, Name, Price, Full Description
 │   │   ├── Interactive 1–5 Star Rating (#starButtons + #detailRating)
 │   │   └── Quantity Selector (#quantity) + [Add to Cart] ──▶ Opens #cartSidebar
