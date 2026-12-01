@@ -250,7 +250,7 @@ The table below records the team's reported test results. Re-run these checks us
 | `T10` | Dynamic Clock & Responsive | Observe `#datetime` for 5 seconds; resize viewport to `768px` and `375px` | Clock updates every second; grids stack cleanly with no horizontal overflow | Clock ticks live; mobile layout adapts cleanly | Pass |
 
 ### 5.2 Testing Evidence (Screenshots)
-Confirm that each screenshot file listed below is included in the submitted screenshots/ folder. Remove any image reference for a screenshot that is not included.
+Confirm that each screenshot file listed below is included in the submitted `screenshots/` folder. Remove any image reference for a screenshot that is not included.
 
 1. **Desktop Home, Hero & Full Menu with Live Footer Clock**  
    ![Desktop Home and Menu](screenshots/01-desktop-home-menu.png)
