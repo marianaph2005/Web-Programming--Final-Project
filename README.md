@@ -234,6 +234,7 @@ All beverage catalog data is stored in the `products` dictionary in [script.js](
 ## 5. Testing, Evaluation and Reflection
 
 ### 5.1 Functional Testing Summary
+The table below records the team's reported test results. Re-run these checks using the exact files and folder structure included in the final ZIP before submission, and update any status that does not pass.
 
 | Test ID | Feature Tested | Test Steps | Expected Result | Actual Result | Status |
 | :--- | :--- | :--- | :--- | :--- | :---: |
@@ -249,6 +250,7 @@ All beverage catalog data is stored in the `products` dictionary in [script.js](
 | `T10` | Dynamic Clock & Responsive | Observe `#datetime` for 5 seconds; resize viewport to `768px` and `375px` | Clock updates every second; grids stack cleanly with no horizontal overflow | Clock ticks live; mobile layout adapts cleanly | Pass |
 
 ### 5.2 Testing Evidence (Screenshots)
+Confirm that each screenshot file listed below is included in the submitted screenshots/ folder. Remove any image reference for a screenshot that is not included.
 
 1. **Desktop Home, Hero & Full Menu with Live Footer Clock**  
    ![Desktop Home and Menu](screenshots/01-desktop-home-menu.png)
